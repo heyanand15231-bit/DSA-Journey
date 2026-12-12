@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0041-first-missing-positive) |
+| [0076-minimum-window-substring](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0138-copy-list-with-random-pointer](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0142-linked-list-cycle-ii) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0067-add-binary) |
+| [0076-minimum-window-substring](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0168-excel-sheet-column-title) |
 | [0179-largest-number](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0179-largest-number) |
@@ -397,4 +399,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/heyanand15231-bit/DSA-Journey/tree/master/0076-minimum-window-substring) |
 <!---LeetCode Topics End-->
